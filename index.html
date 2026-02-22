@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
-<title>LibRTane</title>
+<title>VELORIA</title>
 
 <style>
 *{
@@ -12,30 +12,26 @@
     font-family: Arial, sans-serif;
 }
 
+/* NAVBAR */
 .navbar{
-    background:#c45a1a;
+    background:#1b1b1b; /* koyu tema, Minecraft hissi için */
     padding:15px 50px;
     display:flex;
-    justify-content:space-between;
+    justify-content:center; /* Ortala */
     align-items:center;
 }
 
-.navbar ul{
-    list-style:none;
-    display:flex;
-    gap:30px;
+.navbar h1{
+    color:#00ff00; /* Minecraft yeşili gibi */
+    font-size:28px;
+    letter-spacing:3px;
 }
 
-.navbar a{
-    text-decoration:none;
-    color:white;
-    font-weight:bold;
-}
-
+/* HERO */
 .hero{
     height:100vh;
-    background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
-    url("https://images.unsplash.com/photo-1542751371-adc38448a05e") center/cover no-repeat;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("asd.gif") center/cover no-repeat;
     display:flex;
     flex-direction:column;
     justify-content:center;
@@ -44,30 +40,38 @@
     text-align:center;
 }
 
+
 .hero h1{
-    font-size:60px;
+    font-size:80px;
     letter-spacing:5px;
+    color:#00ff00; /* Minecraft tarzı yeşil */
 }
 
 .hero p{
     margin:20px 0;
-    font-size:20px;
+    font-size:22px;
+    color:white;
 }
 
+/* BUTTON */
 .play-btn{
-    padding:15px 50px;
-    border:2px solid #c45a1a;
+    padding:20px 60px;
+    border:2px solid #00ff00;
     background:transparent;
-    color:white;
-    font-size:18px;
+    color:#00ff00;
+    font-size:24px;
     cursor:pointer;
     transition:0.3s;
+    font-weight:bold;
+    letter-spacing:2px;
 }
 
 .play-btn:hover{
-    background:#c45a1a;
+    background:#00ff00;
+    color:black;
 }
 
+/* DUYURU */
 .news{
     background:#111;
     color:white;
@@ -79,29 +83,25 @@
 </head>
 <body>
 
+<!-- Navbar sadece sunucu ismi -->
 <div class="navbar">
-    <ul>
-        <li><a href="#">OYUNLAR</a></li>
-        <li><a href="#">MARKET</a></li>
-        <li><a href="#">DESTEK</a></li>
-        <li><a href="#">KURALLAR</a></li>
-        <li><a href="#">SIRALAMA</a></li>
-    </ul>
-    <a href="#"><b>GİRİŞ YAP</b></a>
+    <h1>VELORIA</h1>
 </div>
 
+<!-- Hero -->
 <div class="hero">
-    <h1>LIBRTANE</h1>
+    <h1>VELORIA</h1>
     <p>EĞLENCE DÜNYASINA HOŞGELDİN!</p>
 
-    <a href="oyun.zip" download>
+    <a href="oyun.exe" download>
         <button class="play-btn">OYNA</button>
     </a>
 </div>
 
+<!-- Duyuru -->
 <div class="news">
     <h2>DUYURU</h2>
-    <p>Yeni güncelleme geldi! Yeni sistemler eklendi.</p>
+    <p>Yeni güncelleme geldi! Yeni sistemler ve eşyalar eklendi.</p>
 </div>
 
 </body>
